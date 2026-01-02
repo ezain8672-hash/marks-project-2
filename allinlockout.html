@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All In Lock Out Service | 24/7 Roadside Assistance</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background: #f4f6f8;
+color: #333;
+}
+
+header {
+background: #0a2540;
+color: #fff;
+padding: 25px;
+text-align: center;
+}
+
+header h1 {
+margin: 0;
+font-size: 2em;
+}
+
+header p {
+margin: 6px 0 0;
+}
+
+.container {
+max-width: 800px;
+margin: auto;
+padding: 20px;
+}
+
+.card {
+background: #fff;
+border-radius: 8px;
+padding: 20px;
+margin-bottom: 20px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+margin-top: 0;
+color: #0a2540;
+}
+
+label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+
+input, select, textarea, button {
+width: 100%;
+padding: 10px;
+margin-top: 6px;
+font-size: 1em;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+
+textarea {
+resize: vertical;
+}
+
+.inline {
+display: flex;
+align-items: center;
+gap: 10px;
+margin-top: 10px;
+}
+
+.inline input {
+width: auto;
+}
+
+button {
+background: #0a2540;
+color: #fff;
+border: none;
+margin-top: 20px;
+font-size: 1.1em;
+cursor: pointer;
+}
+
+button:hover {
+background: #133a63;
+}
+
+ul {
+padding-left: 20px;
+}
+
+.map iframe {
+width: 100%;
+height: 300px;
+border: none;
+border-radius: 8px;
+}
+
+.contact a {
+color: #0a2540;
+font-weight: bold;
+text-decoration: none;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+font-size: 0.9em;
+color: #777;
+}
+
+/* Floating Call Button */
+.call-now {
+position: fixed;
+bottom: 20px;
+right: 20px;
+background: #0a2540;
+color: #fff;
+padding: 15px 20px;
+border-radius: 50px;
+font-weight: bold;
+text-decoration: none;
+box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+@media (min-width: 768px) {
+.call-now {
+display: none;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>All In Lock Out Service</h1>
+<p>24/7 Roadside Assistance</p>
+<p>Serving Desoto County & Memphis Area</p>
+<p><strong>Call Anytime: 662-655-8767</strong></p>
+</header>
+
+<a class="call-now" href="tel:16626558767">📞 Call Now</a>
+
+<div class="container">
+
+<div class="card">
+<h2>Our Services & Pricing</h2>
+<ul>
+<li>Vehicle Lockout — <strong>$75+</strong></li>
+<li>Flat Tire Change — <strong>$85+</strong></li>
+<li>Light Mechanical Assistance — <strong>$100+</strong></li>
+<li>Emergency ASAP Service — <strong>Priority Pricing Applies</strong></li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Request Service</h2>
+
+<form action="mailto:YOUR_EMAIL@example.com" method="POST" enctype="text/plain">
+
+<label>Full Name</label>
+<input type="text" name="Name" required>
+
+<label>Phone Number</label>
+<input type="tel" name="Phone" required>
+
+<label>Email</label>
+<input type="email" name="Email">
+
+<label>Service Needed</label>
+<select name="Service">
+<option>Vehicle Lockout</option>
+<option>Flat Tire Change</option>
+<option>Light Mechanical Work</option>
+<option>Other</option>
+</select>
+
+<label>Service Location</label>
+<input type="text" name="Location" required>
+
+<label>Date Needed</label>
+<input type="date" name="Date">
+
+<label>Time Needed</label>
+<input type="time" name="Time">
+
+<div class="inline">
+<input type="checkbox" name="ASAP" value="Yes">
+<label>ASAP / Emergency Service</label>
+</div>
+
+<label>Additional Details</label>
+<textarea name="Details" rows="4"></textarea>
+
+<div class="inline">
+<input type="checkbox" required>
+<label>I agree to the service terms and liability waiver below</label>
+</div>
+
+<button type="submit">Submit Service Request</button>
+</form>
+</div>
+
+<div class="card">
+<h2>Payment</h2>
+<p>Payment is required to confirm service.</p>
+<p>
+💳 <a href="YOUR_STRIPE_PAYMENT_LINK" target="_blank">Pay Securely by Card (Stripe)</a>
+</p>
+<ul>
+<li>Cash (On Arrival)</li>
+<li>Zelle</li>
+<li>Cash App</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Service Area</h2>
+<p>We proudly serve Desoto County and the greater Memphis area.</p>
+<div class="map">
+<iframe
+src="https://www.google.com/maps?q=Desoto+County+MS&output=embed">
+</iframe>
+</div>
+</div>
+
+<div class="card">
+<h2>Customer Reviews</h2>
+<p>See what our customers are saying on Facebook:</p>
+<p>
+⭐ <a href="https://www.facebook.com/share/1Bq1zSeYdv/?mibextid=wwXIfr" target="_blank">
+View Facebook Reviews
+</a>
+</p>
+</div>
+
+<div class="card">
+<h2>Liability Waiver & Terms</h2>
+<p>
+By requesting service, you acknowledge that All In Lock Out Service is not
+responsible for pre-existing damage, mechanical failures, or unforeseen
+complications. Services are provided at the customer’s request and risk.
+</p>
+</div>
+
+<div class="card contact">
+<h2>Contact Us</h2>
+<p><strong>Phone:</strong> <a href="tel:16626558767">662-655-8767</a></p>
+<p><strong>Service Area:</strong> Desoto County & Memphis Area</p>
+<p>
+<strong>Facebook:</strong><br>
+<a href="https://www.facebook.com/share/1Bq1zSeYdv/?mibextid=wwXIfr" target="_blank">
+Visit Our Facebook Page
+</a>
+</p>
+<p>Available 24/7 — Nights, Weekends & Holidays</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 All In Lock Out Service • Fast • Reliable • Professional
+</footer>
+
+</body>
+</html>
